@@ -1,0 +1,11 @@
+INSERT INTO SUPPLIER (SUP_ID, SUP_NAME, SUP_COUNTRY, SUP_EMAIL) VALUES ('SUP01', 'Shenzhen Textile Co', 'China', 'sales1@shenzhentextileco.com');
+INSERT INTO SUPPLIER (SUP_ID, SUP_NAME, SUP_COUNTRY, SUP_EMAIL) VALUES ('SUP02', 'Hanoi Garment Ltd', 'Vietnam', 'sales2@hanoigarmentltd.com');
+INSERT INTO SUPPLIER (SUP_ID, SUP_NAME, SUP_COUNTRY, SUP_EMAIL) VALUES ('SUP03', 'Dhaka Apparel Group', 'Bangladesh', 'sales3@dhakaapparelgroup.com');
+INSERT INTO SUPPLIER (SUP_ID, SUP_NAME, SUP_COUNTRY, SUP_EMAIL) VALUES ('SUP04', 'Jakarta Fabrics Corp', 'Indonesia', 'sales4@jakartafabricscorp.com');
+INSERT INTO SUPPLIER (SUP_ID, SUP_NAME, SUP_COUNTRY, SUP_EMAIL) VALUES ('SUP05', 'Toray Industries', 'Japan', 'sales5@torayindustries.com');
+INSERT INTO SUPPLIER (SUP_ID, SUP_NAME, SUP_COUNTRY, SUP_EMAIL) VALUES ('SUP06', 'Ho Chi Minh Knitwear', 'Vietnam', 'sales6@hochiminhknitwear.com');
+INSERT INTO SUPPLIER (SUP_ID, SUP_NAME, SUP_COUNTRY, SUP_EMAIL) VALUES ('SUP07', 'Phnom Penh Garments', 'Cambodia', 'sales7@phnompenhgarments.com');
+INSERT INTO SUPPLIER (SUP_ID, SUP_NAME, SUP_COUNTRY, SUP_EMAIL) VALUES ('SUP08', 'Istanbul Denim Works', 'Turkey', 'sales8@istanbuldenimworks.com');
+INSERT INTO SUPPLIER (SUP_ID, SUP_NAME, SUP_COUNTRY, SUP_EMAIL) VALUES ('SUP09', 'Chennai Cotton Mills', 'India', 'sales9@chennaicottonmills.com');
+INSERT INTO SUPPLIER (SUP_ID, SUP_NAME, SUP_COUNTRY, SUP_EMAIL) VALUES ('SUP10', 'Yangon Apparel Ltd', 'Myanmar', 'sales10@yangonapparelltd.com');
+COMMIT;
