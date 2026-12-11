@@ -1,0 +1,12 @@
+CREATE TABLE CUSTOMER(
+	CUS_ID   varchar(10)   not null,
+	CUS_LNAME   varchar(15)   not null,
+	CUS_FNAME   varchar(15)   not null,
+	CUS_EMAIL   varchar(30)   not null,
+	CUS_PHONE   varchar(15),
+	CUS_POINTS   int   DEFAULT 0,
+	primary key(CUS_ID),
+	CONSTRAINT chk_email check (REGEXP_LIKE(CUS_EMAIL, '^[a-zA-Z][\w.]+@(\S+)$')),
+	CONSTRAINT uq_email UNIQUE (CUS_EMAIL),
+	CONSTRAINT chk_point CHECK (CUS_POINTS >= 0)
+);
